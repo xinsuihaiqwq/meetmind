@@ -1,0 +1,12 @@
+.env
+*.db
+*.db-journal
+*.db-wal
+node_modules/
+.next/
+venv/
+__pycache__/
+uploads/
+knowledge_db/
+dist/
+.idea/

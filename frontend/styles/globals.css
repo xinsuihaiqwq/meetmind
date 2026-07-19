@@ -1,0 +1,108 @@
+/* ===== MeetMind Design Tokens ===== */
+/* 100% from meetmind-saas-prototype.html */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg:        oklch(99% 0.002 240);
+  --surface:   oklch(100% 0 0);
+  --fg:        oklch(18% 0.012 250);
+  --muted:     oklch(54% 0.012 250);
+  --border:    oklch(92% 0.005 250);
+  --accent:    oklch(55% 0.16 265);
+  --accent-lt: oklch(92% 0.04 265);
+  --accent-hv: oklch(50% 0.18 265);
+  --success:   oklch(62% 0.18 145);
+  --success-bg:oklch(94% 0.04 145);
+  --warning:   oklch(68% 0.16 80);
+  --warning-bg:oklch(94% 0.05 80);
+  --danger:    oklch(55% 0.18 20);
+  --danger-bg: oklch(94% 0.03 20);
+
+  --font-display: 'SF Pro Display', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-body:    -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif;
+  --font-mono:    'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --sidebar-w: 260px;
+  --sidebar-collapsed: 68px;
+  --topbar-h: 56px;
+
+  --text-xs: 12px; --text-sm: 13px; --text-base: 14px;
+  --text-md: 16px; --text-lg: 18px; --text-xl: 24px;
+  --text-2xl: 32px; --text-3xl: 40px;
+
+  --space-xs: 4px; --space-sm: 8px; --space-md: 16px;
+  --space-lg: 24px; --space-xl: 32px; --space-2xl: 48px;
+  --shadow-sm: 0 1px 2px oklch(0% 0 0 / 0.04);
+  --shadow-md: 0 4px 12px oklch(0% 0 0 / 0.06);
+  --transition: 180ms ease;
+}
+
+/* ===== RESET ===== */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  color: var(--fg);
+  background: var(--bg);
+  line-height: 1.6;
+  overflow: hidden;
+  height: 100vh;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  font-size: inherit;
+  border: none;
+  background: none;
+}
+
+input, textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  outline: none;
+  transition: border var(--transition);
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-lt);
+}
+
+ul { list-style: none; }
+
+svg { display: block; flex-shrink: 0; }
+
+/* ===== LAYOUT ===== */
+#__next {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--muted); }
